@@ -1,20 +1,20 @@
 Jupyter is currently using Hackpad for the weekly meeting notes and is experiencing data loss caused by network latency and other unknown causes. The team is more than ready to move to a new, more reliable platform.
 
-Requirements
-Must haves:
+**Requirements**
+_Must haves:_
+* Stability/No data loss
+* Real-time collaboration
 
-Stability/No data loss
-Real-time collaboration
-Nice to haves:
+_Nice to haves:_
+* Meeting note archive
+* Identifies individual contributors
+* Visually pleasing
 
-Meeting note archive
-Identifies individual contributors
-Visually pleasing
-Plan
+**Plan**
 
-Test/Evaluate etherpad, SageMath, and Google Docs as potential solutions (List of Pros/Cons in project-mgt wiki)
-Choose one
-Implement
+1. Test/Evaluate etherpad, SageMath, and Google Docs as potential solutions (List of Pros/Cons in project-mgt wiki)
+1. Choose one
+1. Implement
 
 ### Etherpad
 

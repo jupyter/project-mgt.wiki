@@ -1,6 +1,6 @@
-JupyterHub
-Project Management
-JupyterLab
-IPython
-Newsletter Jam Session
-Others
+JupyterHub  
+Project Management  
+JupyterLab  
+IPython  
+Newsletter Jam Session  
+Others  

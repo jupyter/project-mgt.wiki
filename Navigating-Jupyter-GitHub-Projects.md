@@ -5,3 +5,9 @@ Clarify
 
 Implement
 - https://bot.waffle.io/
+
+Short List of Requirements
+- Cross-repo
+- Nested projects
+- Clear dependencies
+- Enables tracking of large projects

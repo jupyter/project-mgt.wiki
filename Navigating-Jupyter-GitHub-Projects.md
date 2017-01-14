@@ -1,3 +1,5 @@
+This document is in progress and is a collection of notes and ideas for Jupyter's GitHub Projects 
+
 Link to GitHub Projects documentation: https://help.github.com/articles/about-projects/
 
 Clarify

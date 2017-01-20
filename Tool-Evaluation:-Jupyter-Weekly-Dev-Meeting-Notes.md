@@ -34,3 +34,11 @@ PROS | CONS
 
 PROS | CONS
 ---- | ----
+
+
+### Hackpad
+
+PROS | CONS
+---- | ----
+E-mails updates| Eats your data
+Tracks who said what even on copy/paste |

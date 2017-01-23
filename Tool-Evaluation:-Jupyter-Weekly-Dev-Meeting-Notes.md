@@ -26,8 +26,6 @@ Less latency | No visible file/archiving structure
 ### Dropbox Paper
 Anyone can view it. If you want to make changes. 
 PROS | CONS
----- | ----
- | 
 
 ### SageMath
 

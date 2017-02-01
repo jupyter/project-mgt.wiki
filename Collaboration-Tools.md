@@ -1,4 +1,5 @@
-mural.ly
+Idea generation & storyboarding
+-mural.co
 
 
 Diagramming

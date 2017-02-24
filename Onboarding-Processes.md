@@ -3,5 +3,6 @@ Online materials
   
   
 
-[Notes from Fall 2016 Project Meeting] (https://etherpad.wikimedia.org/p/notes-onboarding)
+[Onboarding notes from Fall 2016 Project Meeting PjM break-out group] (https://etherpad.wikimedia.org/p/notes-onboarding)
+[Shared Language](https://docs.google.com/spreadsheets/d/1NT9LYDucT-5uo9n7h3gNGJEVV8Emf1N22z-n96OsLtA/edit#gid=0)
 

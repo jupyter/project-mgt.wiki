@@ -1,5 +1,5 @@
-JupyterHub  (Done)
-Project Management  (In progress)
+JupyterHub  (Done)  
+Project Management  (In progress)  
 JupyterLab  
 IPython  
 Newsletter Jam Session  

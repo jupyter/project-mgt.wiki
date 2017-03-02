@@ -6,7 +6,7 @@ https://github.com/willingc/pulse_news
 
 [Min's list of releases script](https://gist.github.com/minrk/196d7e46c4a9aa10325069ab8a84b1f4)
   
-[Script to generate various release stats from GitHub](ipython/tools/github_stats.py)
+[Script to generate various release stats from GitHub](https://github.com/ipython/ipython/blob/master/tools/github_stats.py)
   
 
 ####Tools researched by BIDS Fellows:  

@@ -72,9 +72,9 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 |Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.| Move toward a better balance in project and beyond development | Second release of JupyterLab |
 |Better communications and collaboration across the team of key developers | Higher engagement / connectivity with the wider Jupyter community of users |Widget persistence in sidecar file |
 Improved Operations: define our mission and strategic objectives | Implementation of systems and processes that make the work that we collectively do feel cohesive and organized | Release notebook with Real-time collaboration /RTC implemented |
-Publish a product roadmap that includes a timeline |
+|Publish a product roadmap that includes a timeline | Release notebook 5 with JupyterLab | JupyterLab in wide deployment |
 
-Improved processes: events, website, social media, marketing analytics |
+|Improved processes: events, website, social media, marketing analytics |More complete implementation of sharing in JupyterHub |JupyterLab replaces the existing notebook |
 
 Release IPython 5 |
 
@@ -102,9 +102,9 @@ I am excited to see the docs work pushing forward and making things clearer and 
 
 
 
-Release notebook 5 with JupyterLab |
 
-More complete implementation of sharing in JupyterHub |
+
+
 
 KernelNanny implementation |
 
@@ -125,11 +125,10 @@ Clear timeline for things like JupyterLab and the redesign of the notebook front
 
 
 
-Real-time collaboration implemented |
 
-JupyterLab in wide deployment |
 
-JupyterLab replaces the existing notebook |
+
+
 
 Clear established teams working coordinately toward several of the aims we have as a project. |
 

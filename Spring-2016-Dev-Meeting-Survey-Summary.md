@@ -79,7 +79,7 @@ Improved Operations: define our mission and strategic objectives | Implementatio
 |Prototype sharing in JupyterHub | Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them | Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
 |Reference implementations, tutorial materials for JupyterHub deployments | Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
 |JupyterLab alpha released |JupyterLab adoption and third party plugins, user feedback |
-|Start to work on a focused-teams-based approach, learn to work with a project management tools selected. |Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
+|Start to work on a focused-teams-based approach, learn to work with a project management tools selected. |Clear timeline for JupyterLab and the notebook front end redesign. |
 |Better enable members of our community to help each other |
 |JupyterLab MVP |
 |IPywidgets 6.0 |

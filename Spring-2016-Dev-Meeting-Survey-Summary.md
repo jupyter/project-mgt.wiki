@@ -3,15 +3,15 @@ n=20
 
 ### Do you have prior experience with a project management tool that could help guide the decision-making process?
 
-_Trello_
+_Trello_  
 Poor fit for managing development but might be okay if used exclusively for non-development work
 Gave little value over GitHub
 Kanban boards (in both Trello and Waffle) are useful for grouping tasks based on need, difficulty, etc.
 
-_Waffle_
+_Waffle_  
 waffle.io is the least worst of these choices since the "source of truth" is GitHub
 
-_JIRA_
+_JIRA_  
 Difficult to integrate with GitHub Issues
 in certain aspects it can be better than Github Issues
 did not work well as a bug tracker on a single repo
@@ -21,10 +21,10 @@ integration with Github is awful and artificial
 not bad but lacks native Github integration in the free account and is probably incomplete as a project management tool: no burndowns, epics, or story point support
 A pain for those used to GitHub but it seems to work for larger research labs
 
-_Zenhub (built on top of GitHub)_
+_Zenhub (built on top of GitHub)_  
 offers a high level layer for project management. It has some common tools such as epic (recent addition), kanban dashboards, size estimation, burndown charts, todo lists, etc. It still lacks some pieces but it is growing well enough to be functional by now and will be better in the future.
 
-_Smartsheets_
+_Smartsheets_  
 Mostly to read sheets made by others
 Seemed powerful
 

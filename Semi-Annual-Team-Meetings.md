@@ -4,4 +4,4 @@
 ## Spring 2016 (Berkeley)
 [Meeting Notes](https://jupyter.hackpad.com/Spring-2016-Dev-Meeting-h0y1TIAWxz1)
 
-[Post-Meeting Survey:](https://github.com/jupyter/project-mgt/wiki/Spring-2016-Dev-Meeting-Survey-Summary)
+[Post-Meeting Survey](https://github.com/jupyter/project-mgt/wiki/Spring-2016-Dev-Meeting-Survey-Summary)

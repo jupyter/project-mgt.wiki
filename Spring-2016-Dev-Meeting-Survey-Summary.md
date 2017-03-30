@@ -75,12 +75,9 @@ Improved Operations: define our mission and strategic objectives | Implementatio
 |Publish a product roadmap that includes a timeline | Release notebook 5 with JupyterLab | JupyterLab in wide deployment |
 |Improved processes: events, website, social media, marketing analytics |More complete implementation of sharing in JupyterHub |JupyterLab replaces the existing notebook |
 |Release IPython 5 |KernelNanny implementation |Clear established teams working coordinately toward several of the aims we have as a project. |
-
-Release JupyterHub with services | Prototype real time collaboration | Improve code completion and debugging |
-
-Prototype sharing in JupyterHub | Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them | Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
-
-Reference implementations, tutorial materials for JupyterHub deployments | Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
+|Release JupyterHub with services | Prototype real time collaboration | Improve code completion and debugging |
+|Prototype sharing in JupyterHub | Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them | Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
+|Reference implementations, tutorial materials for JupyterHub deployments | Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
 
 JupyterLab alpha released |
 

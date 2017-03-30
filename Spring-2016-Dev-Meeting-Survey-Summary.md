@@ -1,17 +1,17 @@
-**Summary of Spring 2016 Dev Meeting Survey**
+## **Summary of Spring 2016 Dev Meeting Survey**
 n=20
 
-Do you have prior experience with a project management tool that could help guide the decision-making process?
+### Do you have prior experience with a project management tool that could help guide the decision-making process?
 
-Trello
+_Trello_
 Poor fit for managing development but might be okay if used exclusively for non-development work
 Gave little value over GitHub
 Kanban boards (in both Trello and Waffle) are useful for grouping tasks based on need, difficulty, etc.
 
-Waffle
+_Waffle_
 waffle.io is the least worst of these choices since the "source of truth" is GitHub
 
-JIRA
+_JIRA_
 Difficult to integrate with GitHub Issues
 in certain aspects it can be better than Github Issues
 did not work well as a bug tracker on a single repo
@@ -21,25 +21,25 @@ integration with Github is awful and artificial
 not bad but lacks native Github integration in the free account and is probably incomplete as a project management tool: no burndowns, epics, or story point support
 A pain for those used to GitHub but it seems to work for larger research labs
 
-Zenhub (built on top of GitHub)
+_Zenhub (built on top of GitHub)_
 offers a high level layer for project management. It has some common tools such as epic (recent addition), kanban dashboards, size estimation, burndown charts, todo lists, etc. It still lacks some pieces but it is growing well enough to be functional by now and will be better in the future.
 
-Smartsheets
+_Smartsheets_
 Mostly to read sheets made by others
 Seemed powerful
 
-General comments on  tools: 
+### General comments on  tools: 
 Overly complex tools fall out of use quickly. Often the tools emphasize one goal (management tracking or lines of code produced) at the expenses of others (strategy, refactoring code, sustaining work, customer satisfaction)
 Several respondents reported using Trello or Waffle for a short period of time 
 Two respondents reported having no experience with PjM tools 
 “We run everything on Slack. I use glip for other side team projects and the task manager works well.”
 
-Other responses: 
+### Other responses: 
 Issues are a poor way to design the work to be done on reasonably complex software. In my previous role there was value in adopting a model-based approach for managing not only the system of interest (which we lack, for the most part) but also the demand from downstream users, constraints and exploration/what ifs. Unfortunately, these tools are not yet "web scale.” Managing a consistent model across XX users across X platforms is not really feasible. However, a more limited number of users probably could make something like modelio, papyrus or other CASE/CASyE tools work. One exception would be some of the simpler models, like QFD and prioritization matrices. These can be built in google forms, and provide at least a perspective, even if it is wrong, that encapsulates risk, user preference, technologist assessment and task interrelationships. Tying these to the actual work issues is another story. A big setup like Rational or MagicDraw might have a plugin for Jira, etc. Another way to think about it is as a data interchange format: http://open-services.net/
 
 
 
-What existing challenges do you hope will be solved by adopting a project management tool or project management approach in general?
+### What existing challenges do you hope will be solved by adopting a project management tool or project management approach in general?
 
 Communication and organization: helping teams organize themselves better and know who else may be working on something they need, when that might be ready, etc.
 Prioritization: helping everyone know what needs to be done first, and what else can be impacted by specific activities.
@@ -64,7 +64,7 @@ Managing roadmaps and issues
 
 
 
-Based on the outcomes of the Spring 2016 Dev Meeting, what would you like to see the project accomplish in the next 3, 6, and 12 months?
+### Based on the outcomes of the Spring 2016 Dev Meeting, what would you like to see the project accomplish in the next 3, 6, and 12 months?
 
 3 months
 6 months
@@ -146,7 +146,7 @@ Improve code completion and debugging
 Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors).
 
 
-General feedback / not time-bound
+### General feedback / not time-bound
 More realistic meeting of new roadmap deliverables (that would be created in 6 months) thanks to a smoother process, with good communication between teams and tracking of resources. 
 Continually updated roadmap of major features being worked on and the priority of each.
 Well-defined project scope articulated to the broader community (what is Project Jupyter, and what is it not).

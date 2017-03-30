@@ -29,10 +29,10 @@ Mostly to read sheets made by others
 Seemed powerful
 
 ### General comments on  tools: 
-Overly complex tools fall out of use quickly. Often the tools emphasize one goal (management tracking or lines of code produced) at the expenses of others (strategy, refactoring code, sustaining work, customer satisfaction)
-Several respondents reported using Trello or Waffle for a short period of time 
-Two respondents reported having no experience with PjM tools 
-“We run everything on Slack. I use glip for other side team projects and the task manager works well.”
+* Overly complex tools fall out of use quickly. Often the tools emphasize one goal (management tracking or lines of code produced) at the expenses of others (strategy, refactoring code, sustaining work, customer satisfaction)
+* Several respondents reported using Trello or Waffle for a short period of time 
+* Two respondents reported having no experience with PjM tools 
+* “We run everything on Slack. I use glip for other side team projects and the task manager works well.”
 
 ### Other responses: 
 Issues are a poor way to design the work to be done on reasonably complex software. In my previous role there was value in adopting a model-based approach for managing not only the system of interest (which we lack, for the most part) but also the demand from downstream users, constraints and exploration/what ifs. Unfortunately, these tools are not yet "web scale.” Managing a consistent model across XX users across X platforms is not really feasible. However, a more limited number of users probably could make something like modelio, papyrus or other CASE/CASyE tools work. One exception would be some of the simpler models, like QFD and prioritization matrices. These can be built in google forms, and provide at least a perspective, even if it is wrong, that encapsulates risk, user preference, technologist assessment and task interrelationships. Tying these to the actual work issues is another story. A big setup like Rational or MagicDraw might have a plugin for Jira, etc. Another way to think about it is as a data interchange format: http://open-services.net/
@@ -41,35 +41,33 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 
 ### What existing challenges do you hope will be solved by adopting a project management tool or project management approach in general?
 
-Communication and organization: helping teams organize themselves better and know who else may be working on something they need, when that might be ready, etc.
-Prioritization: helping everyone know what needs to be done first, and what else can be impacted by specific activities.
-Resource allocation: identifying bottlenecks early and directing resources to them.
-Community understanding of project direction: I hope once our roadmap and plans are more clearly outlined, we'll be able to communicate this in a clear way that helps the broader community.
-Tracking of impact: as we achieve specific milestones, I hope we'll be able to then track and record more easily how they are received and what impact they have. This will be useful both for our own internal process and for reporting to funders.
-Better understanding of leadership priorities; better planning view for the next 2-3 weeks; who are the decision makers on a project
-Having a higher level overview of what work is in progress on the project.
-I hope the project management tool we choose provides clarity into the high level basics regarding how we prioritize and schedule both technical and operations work at Project Jupyter. I hope that it allows us to collaborate and communicate better about our strategic initiatives and puts a timeline and outline in place for how we will achieve our larger goals.
-Centralize and prioritize tasks
-I would hope that using a project management tool will allow different aspects of the project to have a better sense of what the long-term goals are for all the other parts of the project, and a better sense of what is being tackled currently. I hope that this will also be visible to people outside the core development team (i.e. nights-and-weekends contributors, and new contributors)
-Losing track of discussions that need attention (bug reports, proposals, etc.)
-Probably a better specification around teams will make us more focused and productive.
-It is a little bit hard to me to figure out how the project management techniques will work in a open source and partial-time contributors environment, but really eager to know how this evolve…
-Focus and accountability
-Accountability
-Better overall signaling and communication across the wider group.
-Transparency would be the biggest win. Looking back, had we done a facilitated problem-solving session around "How might we bring more IDE-like features to the Notebook?", we would have gotten to, and have record of, the reasons for selecting Phosphor over, say, React. Or maybe we would have chosen React. Or GWT. Who knows?
-Communication
-Clearer goals and roadmaps across the whole ecosystem.
-Managing roadmaps and issues
+* Communication and organization: helping teams organize themselves better and know who else may be working on something they need, when that might be ready, etc.
+* Prioritization: helping everyone know what needs to be done first, and what else can be impacted by specific activities.
+* Resource allocation: identifying bottlenecks early and directing resources to them.
+* Community understanding of project direction: I hope once our roadmap and plans are more clearly outlined, we'll be able to communicate this in a clear way that helps the broader community.
+* Tracking of impact: as we achieve specific milestones, I hope we'll be able to then track and record more easily how they are received and what impact they have. This will be useful both for our own internal process and for reporting to funders.
+* Better understanding of leadership priorities; better planning view for the next 2-3 weeks; who are the decision makers on a project
+* Having a higher level overview of what work is in progress on the project.
+* I hope the project management tool we choose provides clarity into the high level basics regarding how we prioritize and schedule both technical and operations work at Project Jupyter. I hope that it allows us to collaborate and communicate better about our strategic initiatives and puts a timeline and outline in place for how we will achieve our larger goals.
+* Centralize and prioritize tasks
+* I would hope that using a project management tool will allow different aspects of the project to have a better sense of what the long-term goals are for all the other parts of the project, and a better sense of what is being tackled currently. I hope that this will also be visible to people outside the core development team (i.e. nights-and-weekends contributors, and new contributors)
+* Losing track of discussions that need attention (bug reports, proposals, etc.)
+* Probably a better specification around teams will make us more focused and productive.
+* It is a little bit hard to me to figure out how the project management techniques will work in a open source and partial-time contributors environment, but really eager to know how this evolve…
+* Focus and accountability
+* Accountability
+* Better overall signaling and communication across the wider group.
+* Transparency would be the biggest win. Looking back, had we done a facilitated problem-solving session around "How might we bring more IDE-like features to the Notebook?", we would have gotten to, and have record of, the reasons for selecting Phosphor over, say, React. Or maybe we would have chosen React. Or GWT. Who knows?
+* Communication
+* Clearer goals and roadmaps across the whole ecosystem.
+* Managing roadmaps and issues
 
 
 
 ### Based on the outcomes of the Spring 2016 Dev Meeting, what would you like to see the project accomplish in the next 3, 6, and 12 months?
 
-3 months
-6 months
-12 months
-Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.
+|3 months | 6 months | 12 months |
+|Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|
 
 Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.
 

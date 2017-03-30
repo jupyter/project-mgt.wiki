@@ -70,79 +70,79 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 |---------|----------|-----------|
 |Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|
 
-Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.
+Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.|
 
-Better communications and collaboration across the team of key developers
+Better communications and collaboration across the team of key developers |
 
-Improved Operations: define our mission and strategic objectives
+Improved Operations: define our mission and strategic objectives |
 
-Publish a product roadmap that includes a timeline
+Publish a product roadmap that includes a timeline |
 
-Improved processes: events, website, social media, marketing analytics
+Improved processes: events, website, social media, marketing analytics |
 
-Release IPython 5
+Release IPython 5 |
 
-Release JupyterHub with services
+Release JupyterHub with services |
 
-Prototype sharing in JupyterHub
+Prototype sharing in JupyterHub |
 
-Reference implementations, tutorial materials for JupyterHub deployments
+Reference implementations, tutorial materials for JupyterHub deployments |
 
-JupyterLab alpha released
+JupyterLab alpha released |
 
-Start to work on a focused-teams-based approach, learn to work with a project management tools selected.
+Start to work on a focused-teams-based approach, learn to work with a project management tools selected. |
 
-Better enable members of our community to help each other
+Better enable members of our community to help each other |
 
-JupyterLab MVP
+JupyterLab MVP |
  
-IPywidgets 6.0
+IPywidgets 6.0 |
 
-UX improvements
+UX improvements |
 
-I am excited to see the docs work pushing forward and making things clearer and more accessible to users and part-time contributors. 
-Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met.
+I am excited to see the docs work pushing forward and making things clearer and more accessible to users and part-time contributors. |
+Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met. |
 
-Move toward a better balance in project and beyond development; 
+Move toward a better balance in project and beyond development; |
 
-Higher engagement / connectivity with the wider Jupyter community of users
+Higher engagement / connectivity with the wider Jupyter community of users |
 
-Implementation of systems and processes that make the work that we collectively do feel cohesive and organized
+Implementation of systems and processes that make the work that we collectively do feel cohesive and organized |
 
-Release notebook 5 with JupyterLab
+Release notebook 5 with JupyterLab |
 
-More complete implementation of sharing in JupyterHub
+More complete implementation of sharing in JupyterHub |
 
-KernelNanny implementation
+KernelNanny implementation |
 
-Prototype real time collaboration
+Prototype real time collaboration |
 
-Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them
+Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them |
 
-Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors
+Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
 
-JupyterLab adoption and third party plugins, user feedback
+JupyterLab adoption and third party plugins, user feedback |
 
-Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved.
-Total world domination (at least in education)
+Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
+Total world domination (at least in education) |
 
-Second release of JupyterLab
+Second release of JupyterLab |
 
-Widget persistence in sidecar file
+Widget persistence in sidecar file |
 
-Release notebook with realtime collaboration
+Release notebook with realtime collaboration |
 
-Real-time collaboration implemented
+Real-time collaboration implemented |
 
-JupyterLab in wide deployment
+JupyterLab in wide deployment |
 
-JupyterLab replaces the existing notebook
+JupyterLab replaces the existing notebook |
 
-Clear established teams working coordinately toward several of the aims we have as a project.
+Clear established teams working coordinately toward several of the aims we have as a project. |
 
-Improve code completion and debugging
+Improve code completion and debugging |
 
-Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors).
+Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
 
 
 ### General feedback / not time-bound

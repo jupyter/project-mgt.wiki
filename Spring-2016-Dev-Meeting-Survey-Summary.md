@@ -68,7 +68,7 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 
 |3 months | 6 months | 12 months |
 |---------|----------|-----------|
-*Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.| *Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met. | *Total world domination (at least in education) 
+* Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.| * Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met. | * Total world domination (at least in education) 
 
 
 Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.|

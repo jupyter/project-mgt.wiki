@@ -80,15 +80,10 @@ Improved Operations: define our mission and strategic objectives | Implementatio
 |Reference implementations, tutorial materials for JupyterHub deployments | Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
 |JupyterLab alpha released |JupyterLab adoption and third party plugins, user feedback |
 |Start to work on a focused-teams-based approach, learn to work with a project management tools selected. |Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
-
 |Better enable members of our community to help each other |
-
 |JupyterLab MVP |
- 
 |IPywidgets 6.0 |
-
 |UX improvements |
-
 |I am excited to see the docs work pushing forward and making things clearer and more accessible to users and part-time contributors. |
 
 

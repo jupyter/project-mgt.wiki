@@ -68,11 +68,10 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 
 |3 months | 6 months | 12 months |
 |---------|----------|-----------|
-|-Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|-Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met. |-Total world domination (at least in education) |
-|-Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.| -Move toward a better balance in project and beyond development | -Second release of JupyterLab |
-|-Better communications and collaboration across the team of key developers | -Higher engagement / connectivity with the wider Jupyter community of users |-Widget persistence in sidecar file |
-
-Improved Operations: define our mission and strategic objectives |
+|Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met. |Total world domination (at least in education) |
+|Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.| Move toward a better balance in project and beyond development | Second release of JupyterLab |
+|Better communications and collaboration across the team of key developers | Higher engagement / connectivity with the wider Jupyter community of users |Widget persistence in sidecar file |
+Improved Operations: define our mission and strategic objectives | Implementation of systems and processes that make the work that we collectively do feel cohesive and organized | Release notebook with realtime collaboration |
 
 Publish a product roadmap that includes a timeline |
 
@@ -102,7 +101,7 @@ I am excited to see the docs work pushing forward and making things clearer and 
 
 
 
-Implementation of systems and processes that make the work that we collectively do feel cohesive and organized |
+
 
 Release notebook 5 with JupyterLab |
 
@@ -125,7 +124,7 @@ Clear timeline for things like JupyterLab and the redesign of the notebook front
 
 
 
-Release notebook with realtime collaboration |
+
 
 Real-time collaboration implemented |
 

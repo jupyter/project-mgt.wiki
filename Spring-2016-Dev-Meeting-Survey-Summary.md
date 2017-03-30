@@ -70,7 +70,7 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 |---------|----------|-----------|
 |Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|
 
-Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.|
+|Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.|
 
 Better communications and collaboration across the team of key developers |
 

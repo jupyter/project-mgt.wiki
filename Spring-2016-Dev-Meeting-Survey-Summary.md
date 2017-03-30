@@ -78,57 +78,44 @@ Improved Operations: define our mission and strategic objectives | Implementatio
 |Release JupyterHub with services | Prototype real time collaboration | Improve code completion and debugging |
 |Prototype sharing in JupyterHub | Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them | Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
 |Reference implementations, tutorial materials for JupyterHub deployments | Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
+|JupyterLab alpha released |JupyterLab adoption and third party plugins, user feedback |
+|Start to work on a focused-teams-based approach, learn to work with a project management tools selected. |Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
 
-JupyterLab alpha released |
+|Better enable members of our community to help each other |
 
-Start to work on a focused-teams-based approach, learn to work with a project management tools selected. |
-
-Better enable members of our community to help each other |
-
-JupyterLab MVP |
+|JupyterLab MVP |
  
-IPywidgets 6.0 |
+|IPywidgets 6.0 |
 
-UX improvements |
+|UX improvements |
 
-I am excited to see the docs work pushing forward and making things clearer and more accessible to users and part-time contributors. |
-
-
-
-
-
-
-
-
-JupyterLab adoption and third party plugins, user feedback |
-
-Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
+|I am excited to see the docs work pushing forward and making things clearer and more accessible to users and part-time contributors. |
 
 
 
 
 ### General feedback / not time-bound
-More realistic meeting of new roadmap deliverables (that would be created in 6 months) thanks to a smoother process, with good communication between teams and tracking of resources. 
-Continually updated roadmap of major features being worked on and the priority of each.
-Well-defined project scope articulated to the broader community (what is Project Jupyter, and what is it not).
-High visibility of team operations via automated or semi-automated metrics on github and other channels.
-Better task prioritization, community onboarding, and cross team collaboration.
-More efficient all-hands dev meeting with better ability to plan outcomes and deliverables for next cycle, and the opportunity to start concrete technical work at dev meeting.
-Publish the Jupyter overview paper. 
-Kernel nanny process 
-Transparent one-time passwords by default on the notebook server
-Build a web console
-Internationalisation of the interface (& docs?) 
-Conversion of notebooks with citations.
-Exploration of alternative front-end designs based on Polymer, React, Backbone, and Angular.
-JupyterLab
-Make JupyterLab a competitor to R-Studio and Tableau
-Release Jupyterlab and gain community additions in the form of plugins.
-I'm looking forward to JupyterLab's release.
-Work more with downstream (linux distros, anaconda, homebrew, docker, etc) to make it easier to use jupyter in "The Way" that a user is expecting
-Multi-user collaboration
-Create a seamless user experience!
-Better DX (developer experience) to increase the number of contributors
-Stretch goal: world domination
+* More realistic meeting of new roadmap deliverables (that would be created in 6 months) thanks to a smoother process, with good communication between teams and tracking of resources. 
+* Continually updated roadmap of major features being worked on and the priority of each.
+* Well-defined project scope articulated to the broader community (what is Project Jupyter, and what is it not).
+* High visibility of team operations via automated or semi-automated metrics on github and other channels.
+* Better task prioritization, community onboarding, and cross team collaboration.
+* More efficient all-hands dev meeting with better ability to plan outcomes and deliverables for next cycle, and the opportunity to start concrete technical work at dev meeting.
+* Publish the Jupyter overview paper. 
+* Kernel nanny process 
+* Transparent one-time passwords by default on the notebook server
+* Build a web console
+* Internationalisation of the interface (& docs?) 
+* Conversion of notebooks with citations.
+* Exploration of alternative front-end designs based on Polymer, React, Backbone, and Angular.
+* JupyterLab
+* Make JupyterLab a competitor to R-Studio and Tableau
+* Release Jupyterlab and gain community additions in the form of plugins.
+* I'm looking forward to JupyterLab's release.
+* Work more with downstream (linux distros, anaconda, homebrew, docker, etc) to make it easier to use jupyter in "The Way" that a user is expecting
+* Multi-user collaboration
+* Create a seamless user experience!
+* Better DX (developer experience) to increase the number of contributors
+* Stretch goal: world domination
 
 

@@ -73,16 +73,14 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 |Better communications and collaboration across the team of key developers | Higher engagement / connectivity with the wider Jupyter community of users |Widget persistence in sidecar file |
 Improved Operations: define our mission and strategic objectives | Implementation of systems and processes that make the work that we collectively do feel cohesive and organized | Release notebook with Real-time collaboration /RTC implemented |
 |Publish a product roadmap that includes a timeline | Release notebook 5 with JupyterLab | JupyterLab in wide deployment |
-
 |Improved processes: events, website, social media, marketing analytics |More complete implementation of sharing in JupyterHub |JupyterLab replaces the existing notebook |
+|Release IPython 5 |KernelNanny implementation |Clear established teams working coordinately toward several of the aims we have as a project. |
 
-Release IPython 5 |
+Release JupyterHub with services | Prototype real time collaboration | Improve code completion and debugging |
 
-Release JupyterHub with services |
+Prototype sharing in JupyterHub | Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them | Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
 
-Prototype sharing in JupyterHub |
-
-Reference implementations, tutorial materials for JupyterHub deployments |
+Reference implementations, tutorial materials for JupyterHub deployments | Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
 
 JupyterLab alpha released |
 
@@ -105,36 +103,11 @@ I am excited to see the docs work pushing forward and making things clearer and 
 
 
 
-
-KernelNanny implementation |
-
-Prototype real time collaboration |
-
-Keep working on the teams consolidation, giving them enough space to push forward their niche but also requesting good communication between them |
-
-Address the big asks from the UX survey; git integration, improved version control of notebook documents, integration with native editors |
-
 JupyterLab adoption and third party plugins, user feedback |
 
 Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
 
 
-
-
-
-
-
-
-
-
-
-
-
-Clear established teams working coordinately toward several of the aims we have as a project. |
-
-Improve code completion and debugging |
-
-Better communication between different parts of the project, and a stronger emphasis on recruiting new contributors (especially part-time contributors). |
 
 
 ### General feedback / not time-bound

@@ -70,8 +70,7 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 |---------|----------|-----------|
 -Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|-Iron out the kinks of the above process so that team dynamic is vastly improved, successful delivery on most roadmap items, as well as a clear and actionable diagnostic on why some weren't met. |-Total world domination (at least in education) 
 
-
-Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.|
+-Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.| -Move toward a better balance in project and beyond development | -Second release of JupyterLab 
 
 Better communications and collaboration across the team of key developers |
 
@@ -103,8 +102,6 @@ UX improvements |
 
 I am excited to see the docs work pushing forward and making things clearer and more accessible to users and part-time contributors. |
 
-Move toward a better balance in project and beyond development; |
-
 Higher engagement / connectivity with the wider Jupyter community of users |
 
 Implementation of systems and processes that make the work that we collectively do feel cohesive and organized |
@@ -126,7 +123,7 @@ JupyterLab adoption and third party plugins, user feedback |
 Clear timeline for things like JupyterLab and the redesign of the notebook front end. I hope that these major refactorings/rewritings will finish soon. It feels a bit like it's not really worth it to contribute to things in the existing notebook front end since it is going to be eventually replaced, but that's a bad state to be in because it means bugs are less likely to be fixed and UX is less likely to be improved. |
 
 
-Second release of JupyterLab |
+
 
 Widget persistence in sidecar file |
 

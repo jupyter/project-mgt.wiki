@@ -1,4 +1,3 @@
-## **Summary of Spring 2016 Dev Meeting Survey**
 n=20
 
 ### Do you have prior experience with a project management tool that could help guide the decision-making process?

@@ -67,6 +67,7 @@ Issues are a poor way to design the work to be done on reasonably complex softwa
 ### Based on the outcomes of the Spring 2016 Dev Meeting, what would you like to see the project accomplish in the next 3, 6, and 12 months?
 
 |3 months | 6 months | 12 months |
+|---------|----------|-----------|
 |Clear roadmap and team outline, with teams making concrete progress on this roadmap with periodic check-ins and knowledge of how other teams are moving forward.|
 
 Radically improve team communication and sharing of information; more positive, encouraging, and appreciative working environment.

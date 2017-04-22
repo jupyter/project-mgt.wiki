@@ -1,5 +1,6 @@
 #### Next
 Widgets & Extensions
+- Some history on widgets: https://groups.google.com/forum/#!searchin/jupyter/widget$20landscape%7Csort:relevance/jupyter/ZQs744nQiMI/t3yjdfOJCwAJ
 
 #### Proposed
 JupyterLab  

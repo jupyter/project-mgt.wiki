@@ -1,0 +1,1 @@
+https://github.com/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2017/wiki/Personas
